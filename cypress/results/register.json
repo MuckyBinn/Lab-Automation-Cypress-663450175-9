@@ -1,0 +1,33 @@
+{
+  "case": "success",
+  "url": "https://robot-lab.onrender.com/api/auth/register",
+  "method": "POST",
+  "body": {
+    "firstName": "NongSaya",
+    "lastName": "NarakChipHai",
+    "email": "WhyNongSayaSoCuteWaNongAiMaiKhaojaiAaiWhunwailaew1759423588433@nongsayacutestintheworld.com",
+    "password": "123456123456123456"
+  },
+  "status": 201,
+  "response": {
+    "_id": "68deac62d8452b75698a9aae",
+    "firstName": "NongSaya",
+    "lastName": "NarakChipHai",
+    "email": "WhyNongSayaSoCuteWaNongAiMaiKhaojaiAaiWhunwailaew1759423588433@nongsayacutestintheworld.com",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGVhYzYyZDg0NTJiNzU2OThhOWFhZSIsImlhdCI6MTc1OTQyMzU4NywiZXhwIjoxNzU5NDI3MTg3fQ.PWizGKmTpMKwn9L_qiMlBNGlzDGB70dG-amzJVOfyb4"
+  }
+}{
+  "case": "fail",
+  "url": "https://robot-lab.onrender.com/api/auth/register",
+  "method": "POST",
+  "body": {
+    "firstName": "NongSaya",
+    "lastName": "Is The Best!",
+    "email": "muckybinn@gmail.com",
+    "password": "123456123456"
+  },
+  "status": 400,
+  "response": {
+    "message": "User already exists"
+  }
+}

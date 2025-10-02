@@ -1,0 +1,17 @@
+{
+  "case": "success",
+  "status": 200,
+  "body": {
+    "_id": "68de89e5d8452b75698a9696",
+    "firstName": "muckybinn@gmail.com",
+    "lastName": "Tanabodee Pakpoom",
+    "email": "muckybinn@gmail.com",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZGU4OWU1ZDg0NTJiNzU2OThhOTY5NiIsImlhdCI6MTc1OTQyMzU0OSwiZXhwIjoxNzU5NDI3MTQ5fQ.QyR4Mwn6-Fw_0-fQBSHdFe3K6YAxJ5i7zUv4uidUSg8"
+  }
+}{
+  "case": "fail",
+  "status": 401,
+  "body": {
+    "message": "Invalid email or password"
+  }
+}

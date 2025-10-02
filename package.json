@@ -1,0 +1,14 @@
+{
+  "name": "lab-cypress-for-robot-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run --config video=false",
+    "replay": "node replay_requests.js"
+  },
+  "devDependencies": {
+    "cypress": "^12.17.0",
+    "axios": "^1.4.0"
+  }
+}
